@@ -60,10 +60,14 @@
   "chat.includeReferencedInstructions": true,
   "chat.useAgentsMdFile": true,
   // limit Intellisense help in the terminal
+<<<<<<< HEAD
   "terminal.integrated.initialHint": false,
   "cSpell.words": [
     "Kamwokya",
     "Malaika",
     "socialmedia"
   ]
+=======
+  "terminal.integrated.initialHint": false
+>>>>>>> 66879e4 (sasa)
 }

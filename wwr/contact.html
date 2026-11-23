@@ -11,47 +11,70 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
-        <img src="images/logo.jpg" alt="Logo, Please enjoy the ride and come again soon!" width="100">
-        <nav>
+        <a class="brand" href="index.html" aria-label="White Water Rafting Company home">
+            <img src="images/logo.jpg" alt="">
+        </a>
+        <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="trips.html">Trips</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main id="main-content">
+        <section id="company-info">
+            <h1>White Water Rafting Company</h1>
+            <address>
+                123 Main River Street<br>
+                Kolob, California
+            </address>
+            <p>+1 999 999 9999</p>
+            <p><a href="mailto:info@whitewater.com">info@whitewater.com</a></p>
+        </section>
+
+        <div class="contact-layout">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d997.436447159975!2d32.61556485632312!3d0.34548219174024936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb910ba363d1%3A0x64b4da4382891f5f!2sThe%20Church%20of%20Jesus%20Christ%20of%20Latter-day%20Saints!5e0!3m2!1sen!2sug!4v1795830492894!5m2!1sen!2sug" title="Location map" width="900" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
         <section id="contact-form">
-            <h1>Contact Us</h1>
-            <form action="submit_form.php" method="POST">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
+            <form action="mailto:info@whitewater.com" method="post" enctype="text/plain">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Placeholder" required>
+                </div>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" rows="4" required></textarea>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                </div>
 
                 <fieldset>
-                    <legend>What is your message about?</legend>
-                    <label><input type="radio" id="purpose-general" name="purpose" value="general"> General Inquiry</label>
-                    <label><input type="radio" id="purpose-booking" name="purpose" value="booking"> Booking Request</label>
-                    <label><input type="radio" id="purpose-other" name="purpose" value="other"> Other</label>
+                    <legend>Message Purpose</legend>
+                    <label><input type="radio" id="purpose-general" name="purpose" value="general" checked> General Inquiry</label>
+                    <label><input type="radio" id="purpose-booking" name="purpose" value="reservation"> Reservation Question</label>
+                    <label><input type="radio" id="purpose-other" name="purpose" value="website"> Website Suggestion</label>
                 </fieldset>
 
-                <input type="checkbox" id="newsletter" name="newsletter">
-                <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                <div class="form-row message-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Type here" required></textarea>
+                </div>
 
-                <button type="submit">Send Message</button>
+                <label class="newsletter-option" for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    Please Subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Get in Touch</button>
             </form>
         </section>
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d997.436447159975!2d32.61556485632312!3d0.34548219174024936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb910ba363d1%3A0x64b4da4382891f5f!2sThe%20Church%20of%20Jesus%20Christ%20of%20Latter-day%20Saints!5e0!3m2!1sen!2sug!4v1795830492894!5m2!1sen!2sug" width="900" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
 
         <section id="employees">
-            <h2>Meet Our Team</h2>
+            <h2>We Are Here to Serve You</h2>
             <figure>
                 <img src="images/profile4.webp" alt="Portrait of the rafting company manager">
                 <figcaption>General Manager — Angel Malaika</figcaption>
@@ -64,32 +87,12 @@
                 <img src="images/profile2.jpg" alt="Portrait of the rafting company supervisor">
                 <figcaption>Supervisor — Edward Smith</figcaption>
             </figure>
-            <figure>
-                <img src="images/profile1.jpg" alt="Portrait of the rafting company secretary">
-                <figcaption>Secretary — Alice Johnson</figcaption>
-            </figure>
         </section>
 
-        <section id="company-info">
-            <h3>White Water Rafting Company</h3>
-            <address>
-                Market area, Kamwokya II
-            </address>
-            <p>
-                Phone:
-                <a href="tel:+256704783154">+256704783154</a>
-            </p>
-            <p>
-                Email:
-                <a href="mailto:marvorobert9@gmail.com">
-                    marvorobert9@gmail.com
-                </a>
-            </p>
-        </section>
     </main>
     <footer>
         <p>&copy; 2026 White Water Rafting Company. All rights reserved.</p>
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media">
             <a href="https://www.facebook.com">
                 <img src="images/facebook.svg" alt="Facebook">
             </a>

@@ -8,26 +8,29 @@
     <title>About Us | White Water Rafting Company</title>
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
+
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
-        <img src="images/logo.jpg" alt="Logo, Please enjoy the ride and come again soon!" width="100">
-        <nav>
+        <a class="brand" href="index.html" aria-label="White Water Rafting Company home">
+            <img src="images/logo.jpg" alt="">
+        </a>
+        <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
+                <li><a href="about.html" aria-current="page">About Us</a></li>
                 <li><a href="trips.html">Trips</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main id="main-content">
         <div class="hero">
-            <img src="images/rafting2.jpg" alt="Hero Image,Please enjoy the ride with colorful paddles!" width="50">
+            <img src="images/rafting2.jpg" alt="Bright paddles ready for a day on the river">
             <h1>White Water Rafting Company</h1>
             <article>
-                <p>This is the about page.</p>
-                <img src="images/small1.jpg" alt="Rafting Image, Come lets celebrate in life jackets beside the river!" width="400">
-                <p>Welcome to our white water rafting company! We offer thrilling adventures on some of the most exciting rivers in the world. Our experienced guides ensure a safe and unforgettable experience for all skill levels.</p>
+                <img src="images/small1.jpg" alt="Rafters celebrating together beside the river">
+                <p>We bring people together on the river with memorable guided trips, a welcoming crew, and safety at the heart of every adventure.</p>
             </article>
         </div>
         <section id="history">
@@ -62,7 +65,7 @@
     </main>
     <footer>
         <p>&copy; 2026 White Water Rafting Company. All rights reserved.</p>
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media">
             <a href="https://www.facebook.com">
                 <img src="images/facebook.svg" alt="Face book icon">
             </a>
@@ -75,4 +78,5 @@
         </nav>
     </footer>
 </body>
+
 </html>
