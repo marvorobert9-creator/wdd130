@@ -691,6 +691,67 @@ footer p {
   margin: 0;
 }
 
+.trip-summary {
+  margin: 40px 24px 0;
+}
+
+.trip-summary table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.trip-summary th,
+.trip-summary td {
+  border: 1px solid #bbb;
+  padding: 12px;
+  text-align: left;
+}
+
+.home-newsletter {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.home-newsletter h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+.home-newsletter p {
+  margin-bottom: 24px;
+}
+
+.home-newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.home-newsletter input[type="email"] {
+  flex: 1;
+  min-width: 240px;
+  padding: 12px 16px;
+  border: 1px solid #fff;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.home-newsletter button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 2px;
+  background: var(--accent-color2);
+  color: #1d302d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-newsletter button:hover {
+  background: #f2a66f;
+}
+
 @media (max-width: 860px) {
   header {
     grid-template-columns: 72px 1fr;
